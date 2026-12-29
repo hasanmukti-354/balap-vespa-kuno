@@ -1,8 +1,8 @@
-# Balap Vespa Kuno
+# Balap Skuter Kuno
 
 Game balap skuter klasik di browser: tiga sirkuit, tujuh lawan, tiga putaran.
 
-**Main:** https://hasanmukti-354.github.io/balap-vespa-kuno/
+**Main:** https://balap-skuter-kuno.rils.web.id/
 
 | Aksi | Laptop | HP |
 |---|---|---|
@@ -15,6 +15,8 @@ Game balap skuter klasik di browser: tiga sirkuit, tujuh lawan, tiga putaran.
 
 Tingkat kesulitan (Santai, Normal, Ngebut) mengatur laju lawan dan jumlah angkot serta becak. Rekor disimpan terpisah per tingkat.
 
-Cara memasang papan skor bersama ada di [papan-skor/README.md](papan-skor/README.md).
+Kode game ada di folder `rils/` (`index.html`, `gaya.css`, `game.js`), tanpa proses build, dan terbit di Rils. Mengubah folder ini tidak otomatis mengubah game yang terbit. `index.html` di tingkat atas hanya mengalihkan link GitHub Pages lama.
 
-Seluruh game ada di `index.html`, tanpa proses build. Data skuter, sirkuit, dan lawan ada di konstanta `SCOOTS`, `TRACKS`, `LEVELS`, dan `RIVALS`.
+Papan skor memakai tabel `skor` di Rils: pemain hanya bisa melihat dan menambah.
+
+Data skuter, sirkuit, dan lawan ada di konstanta `SCOOTS`, `TRACKS`, `LEVELS`, dan `RIVALS`.
