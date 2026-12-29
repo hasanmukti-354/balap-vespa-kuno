@@ -151,7 +151,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-o
 <script>
 {
 // URL web app Google Apps Script (lihat papan-skor/README.md). Kosong = papan skor disembunyikan.
-const SKOR_URL='';
+const SKOR_URL='https://script.google.com/macros/s/AKfycbxpP_u1DLaP75nUDxQhTUaGiKDKvz4_DDQzPjFQ5uoisVyLWig3FmrESZlmliq3fpuppg/exec';
 const $=id=>document.getElementById(id),cv=$('c'),g=cv.getContext('2d');
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('vespa-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('vespa-'+k,JSON.stringify(v))}catch{}}};
