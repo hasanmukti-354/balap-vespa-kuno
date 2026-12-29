@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Balap Skuter Kuno</title>
+<meta name="claude:search" content="Game balap skuter klasik bergaya arcade pseudo-3D seperti OutRun. Pemain memilih skuter dan sirkuit, menyalip tujuh lawan, menghindari angkot, becak dan lubang, lalu memungut oli samping untuk ngebut. Waktu finis bisa dikirim ke papan skor. Tampil sebagai poster Indonesia retro dengan gunung, pantai dan kota tua. Vintage scooter racing game.">
+<meta name="description" content="Tiga sirkuit, tujuh lawan. Awas angkot, becak, dan jalan berlubang! Main langsung di browser.">
+<link rel="canonical" href="https://balap-skuter-kuno.rils.web.id/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Balap Skuter Kuno">
+<meta property="og:description" content="Tiga sirkuit, tujuh lawan. Awas angkot, becak, dan jalan berlubang! Main langsung di browser.">
+<meta property="og:url" content="https://balap-skuter-kuno.rils.web.id/">
+<meta property="og:image" content="https://hasanmukti-354.github.io/balap-vespa-kuno/preview-skuter.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Skuter klasik hijau di jalan pegunungan dengan judul Balap Skuter Kuno">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<main id="g">
+<canvas id="c" aria-label="Arena balap"></canvas>
+
+<div id="menu">
+  <div id="hero">
+    <div><h1>Balap Skuter Kuno</h1><p>Tiga putaran, tujuh lawan. Awas angkot, becak, dan jalan berlubang.</p></div>
+    <svg viewBox="0 0 440 290" role="img" aria-label="Skuter klasik tampak samping">
+      <ellipse cx="215" cy="276" rx="195" ry="11" fill="#1d2b33" opacity=".35"/>
+      <g id="wheels"></g>
+      <path d="M338 226 L306 92" stroke="#c9ced0" stroke-width="13" stroke-linecap="round"/>
+      <path d="M282 232 C281 178 270 130 279 86 Q282 72 294 74 L309 78 C303 132 312 184 322 214 Q318 238 296 246 L186 246 L186 226 Z" style="fill:var(--body)"/>
+      <path d="M279 86 Q282 72 294 74 L299 75 C290 130 297 188 305 219 Q301 234 288 240 L282 232 C281 178 270 130 279 86Z" fill="#fff" opacity=".28"/>
+      <path d="M186 236 H292" stroke="#1d2b33" stroke-width="6"/>
+      <path d="M38 196 C34 140 78 122 138 122 C186 122 210 150 212 236 L196 246 L150 246 C146 214 128 194 100 194 C74 194 58 212 54 232 Q40 224 38 196Z" style="fill:var(--body)"/>
+      <path d="M54 206 C54 158 92 144 132 146 C166 148 180 172 178 206 C176 234 158 240 146 232 C142 206 124 188 100 188 C80 188 66 198 58 214Z" fill="#fff" opacity=".25"/>
+      <path d="M60 184 C68 156 98 150 134 151" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+      <g stroke="#1d2b33" stroke-width="4" stroke-linecap="round" opacity=".55"><path d="M146 172h22M146 181h24M147 190h23"/></g>
+      <path d="M74 120 C70 98 96 98 120 103 C148 96 188 92 204 108 Q206 122 192 123 Z" fill="#7a3b22"/>
+      <path d="M80 108 C96 99 110 106 122 108 C150 101 180 98 198 108" fill="none" stroke="#b86a43" stroke-width="4"/>
+      <circle cx="37" cy="130" r="25" fill="#22292d"/><circle cx="37" cy="130" r="13" fill="#e8dfc6"/><circle cx="37" cy="130" r="5" fill="#22292d"/>
+      <path d="M50 120 L76 118 M46 146 L64 150" stroke="#c9ced0" stroke-width="5"/>
+      <rect x="29" y="174" width="14" height="19" rx="6" fill="#d9402b"/>
+      <path d="M294 214 C296 184 322 174 346 180 C376 187 388 208 387 234 L377 236 C372 214 354 206 338 206 C322 206 310 214 304 226Z" style="fill:var(--body)"/>
+      <path d="M306 202 C316 186 336 183 354 190" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+      <path d="M272 62 Q276 44 300 46 L320 50 Q330 62 322 76 L296 80 Q276 78 272 62Z" style="fill:var(--body)"/>
+      <ellipse cx="324" cy="62" rx="8" ry="16" fill="#ffe9a3" stroke="#c9ced0" stroke-width="4"/>
+      <path d="M286 60 L254 54" stroke="#22292d" stroke-width="12" stroke-linecap="round"/>
+      <path d="M284 48 L276 16" stroke="#c9ced0" stroke-width="4"/><circle cx="274" cy="13" r="12" fill="#e8f2f0" stroke="#c9ced0" stroke-width="4"/>
+      <path d="M118 244 L74 262 L44 262" stroke="#8d979b" stroke-width="10" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+  <div id="pick"><div>
+    <fieldset><legend>Skuter</legend><div class="opts" id="scoots"></div><div id="stats"></div></fieldset>
+    <fieldset><legend>Sirkuit</legend><div class="opts" id="tracks"></div></fieldset>
+    <fieldset id="lvl"><legend>Tingkat kesulitan</legend><div class="opts" id="levels"></div><div id="rec"><p id="best"></p><button id="openB" type="button" hidden>Papan skor</button></div></fieldset>
+    <button class="go" id="start">Mulai balap</button>
+    <p id="how">Belok <kbd>←</kbd> <kbd>→</kbd>, gas <kbd>↑</kbd>, rem <kbd>↓</kbd>, gas pol <kbd>Spasi</kbd>, klakson <kbd>H</kbd>, jeda <kbd>P</kbd>. Di HP gasnya otomatis. Pungut botol oli untuk mengisi gas pol.</p>
+  </div></div>
+</div>
+
+<div id="hud" hidden>
+  <div id="top"><div id="pos"></div><div id="info"></div><div id="btns"><button id="snd">Suara: nyala</button><button id="pz">Jeda</button></div></div>
+  <div id="map"></div>
+  <div id="msg" aria-live="polite"></div>
+  <div id="oil">Oli samping<i></i></div>
+  <svg id="gauge" viewBox="0 0 160 160"><circle cx="80" cy="80" r="75" fill="#fff6df" stroke="#1d2b33" stroke-width="6"/><circle cx="80" cy="80" r="67" fill="none" stroke="#b9c0c1" stroke-width="4"/><g id="ticks"></g><text x="80" y="122" text-anchor="middle" font-size="24" font-weight="700" fill="#1d2b33" id="kmh">0</text><text x="80" y="138" text-anchor="middle" font-size="13" fill="#1d2b33">km/jam</text><path id="needle" d="M76 88 L80 24 L84 88Z" fill="#d9402b"/><circle cx="80" cy="80" r="8" fill="#1d2b33"/></svg>
+  <div id="touch"><div><button data-k="left" aria-label="Kiri"><svg viewBox="0 0 24 24"><path d="M17 3 5 12l12 9z"/></svg></button><button data-k="right" aria-label="Kanan"><svg viewBox="0 0 24 24"><path d="m7 3 12 9-12 9z"/></svg></button></div><div><button data-k="down">Rem</button><button data-k="boost" style="background:#ffc53d">Gas pol</button></div></div>
+</div>
+
+<div class="dlg" id="pause" hidden><div><h2>Istirahat dulu</h2><p>Mesin masih hangat, lanjut kapan saja.</p><div class="row"><button class="go" id="resume">Lanjut</button><button id="quit1">Ke menu</button></div></div></div>
+<div class="dlg" id="end" hidden><div><h2 id="endT"></h2><p id="endP"></p><ol id="rank"></ol>
+  <form id="send" hidden><label for="nama">Nama di papan skor (bisa dilihat semua pemain)</label><div class="row"><input id="nama" maxlength="16" autocomplete="nickname" required><button id="sendB">Kirim skor</button></div><p id="sendM" role="status"></p></form>
+  <div class="row"><button class="go" id="again">Balap lagi</button><button id="quit2">Ke menu</button></div></div></div>
+
+<div class="dlg" id="board" role="dialog" aria-labelledby="boardT" hidden><div><h2 id="boardT">Papan skor</h2>
+  <div class="row sel"><label>Sirkuit<select id="bT"></select></label><label>Tingkat<select id="bL"></select></label></div>
+  <ol id="bR"></ol><p id="bM" role="status"></p><div class="row"><button class="go" id="bX">Tutup</button></div></div></div>
+
+</main>
+<script src="/_layanan/supabase.js"></script>
+<script src="/_layanan/konfig.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
