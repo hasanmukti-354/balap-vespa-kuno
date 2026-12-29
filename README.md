@@ -13,4 +13,6 @@ Game balap skuter klasik di browser: tiga sirkuit, tujuh lawan, tiga putaran.
 | Klakson | H | - |
 | Jeda | P | Jeda |
 
-Seluruh game ada di `index.html`, tanpa proses build. Data skuter, sirkuit, dan lawan ada di konstanta `SCOOTS`, `TRACKS`, dan `RIVALS`.
+Tingkat kesulitan (Santai, Normal, Ngebut) mengatur laju lawan dan jumlah angkot serta becak. Rekor disimpan terpisah per tingkat.
+
+Seluruh game ada di `index.html`, tanpa proses build. Data skuter, sirkuit, dan lawan ada di konstanta `SCOOTS`, `TRACKS`, `LEVELS`, dan `RIVALS`.
