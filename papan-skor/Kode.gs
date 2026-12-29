@@ -1,5 +1,10 @@
 // Papan skor Balap Vespa Kuno. Tempel di Google Sheets: Ekstensi > Apps Script.
 // Satu nama punya satu baris per sirkuit dan tingkat, yaitu waktu terbaiknya.
+
+/**
+ * Batasi izin ke spreadsheet ini saja, bukan semua spreadsheet di akun.
+ * @OnlyCurrentDoc
+ */
 const SIRKUIT = ['Puncak', 'Pantura', 'Kota Tua'];
 const TINGKAT = ['Santai', 'Normal', 'Ngebut'];
 const SKUTER = ['Congo', 'Super', 'PX'];
