@@ -79,7 +79,7 @@ function tride(x,im){
  x.fillStyle='#14090b';x.fillRect(24,0,200,240);if(im)x.drawImage(im,19,16,206,206);else R(x,24,96,200,44,0,'#c8202f');
  const l=x.createLinearGradient(24,0,222,0);[['#fff3',0],['#0000',.25],['#0005',.5],['#fff2',.74],['#0003',1]].forEach(([c,p])=>l.addColorStop(p,c));x.fillStyle=l;x.fillRect(24,0,200,240);x.restore();
 }
-const logo=new Image();logo.onload=()=>tride(S.tride.getContext('2d'),logo);logo.src='https://hasanmukti-354.github.io/balap-vespa-kuno/t-ride.webp';
+const logo=new Image();logo.onload=()=>tride(S.tride.getContext('2d'),logo);logo.onerror=()=>{logo.onerror=null;logo.src='https://cdn.jsdelivr.net/gh/hasanmukti-354/balap-vespa-kuno@main/t-ride.webp'};logo.src='https://raw.githubusercontent.com/hasanmukti-354/balap-vespa-kuno/main/t-ride.webp';
 function sign(x,l){R(x,68,100,14,90,2,'#5b6266');R(x,8,8,134,100,8,'#1d2b33');P(x,l?'M100 20 L52 58 L100 96 H72 L26 58 L72 20Z M128 20 L96 46 V70 L128 96':'M50 20 L98 58 L50 96 H78 L124 58 L78 20Z','#ffc53d')}
 const SIZE={pohon:900,teh:900,palem:1000,warung:1300,bensin:480,umbul:420,tride:720,lampu:560,gedung:2300,panahL:460,panahR:460,angkot:620,becak:460,lubang:420,oli:190,gapura:3500};
 for(const r of RIVALS)r.spr=mk(200,360,x=>scooter(x,r[1],r[2],r[2]==='#fff'||r[2]==='#f4f0e2'?'#2e7f86':'#f4f0e2','B '+(1950+RIVALS.indexOf(r)*4)));
